@@ -8,10 +8,10 @@ Format:
 
 Use "< br >" for line breaks <br>
 
-Core draft completed<br>
-10/06/2020<br>
-Robot successfully makes it to the finish line without losing the line.<br> 
-Code could be made more efficient and neater by being put into functions.<br> 
+<br>##Core draft completed<br>
+<br>##*10/06/2020<br>
+<br>* Robot successfully makes it to the finish line without losing the line.<br> 
+<br>* Code could be made more efficient and neater by being put into functions.<br> 
 
 
 
