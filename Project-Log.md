@@ -20,7 +20,9 @@ Use "< br >" for line breaks <br>
 ## Core code completed<br>
 ### 11/06/2020<br>
 * Code has been modified to run more efficiently.<br> 
-* Code should test at column 99 for better performance around sharp corners.<br> 
+* Code should test at column 99 for better performance around sharp corners.<br>
+* One team member finds that testing at column 50 breaks program, but works at column 51, <br> other team members do not experience the same issue <br>
+ 
 
 
 
