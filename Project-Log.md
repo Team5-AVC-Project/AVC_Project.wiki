@@ -1,5 +1,5 @@
-Project Milestones
-Format (copy and paste between the lines):
+# Project Milestones <br>
+Format (copy and paste between the *** ):
 
 ***
 
