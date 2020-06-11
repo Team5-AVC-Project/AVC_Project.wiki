@@ -17,5 +17,10 @@ Use "< br >" for line breaks <br>
 * Robot successfully makes it to the finish line without losing the line.<br> 
 * Code could be made more efficient and neater by being put into functions.<br> 
 
+## Core code completed<br>
+### 11/06/2020<br>
+* Code has been modified to run more efficiently.<br> 
+* Code should test at column 99 for better performance around sharp corners.<br> 
+
 
 
