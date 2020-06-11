@@ -8,5 +8,10 @@ Format:
 
 Use "< br >" for line breaks <br>
 
+Core draft completed 
+10/06/2020
+Robot successfully makes it to the finish line without losing the line. 
+Code could be made more efficient and neater by being put into functions. 
+
 
 
