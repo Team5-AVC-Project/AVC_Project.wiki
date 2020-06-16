@@ -28,6 +28,21 @@ Use "< br >" for line breaks <br>
 * Robot is capable of reaching the flag at the end of the completion maze<br> 
 * Code should stop once it reaches the flag.<br>
  
+## Completion draft improved<br>
+### 12/06/2020<br>
+* Code is overhauled and made more efficient.<br>
 
+## Completion completed<br>
+### 15/06/2020<br>
+* Completion code is finished, and decided upon for improvement of code to challenge level <br>
 
+## Challenge draft completed<br>
+### 16/06/2020<br>
+* Code can maintain steady movements and turn <br>
+* Code breaks when entering the maze where there is a larger gap between lines, may need to change how algorithm works <br>
 
+## Challenge draft completed<br>
+### 17/06/2020<br>
+* Code now performs at challenge level expectancy, capable of reaching the flag <br>
+* Code is capable of performing all levels <br>
+* Waiting for team members to test and to confirm completion of project <br>
