@@ -46,3 +46,8 @@ Use "< br >" for line breaks <br>
 * Code now performs at challenge level expectancy, capable of reaching the flag <br>
 * Code is capable of performing all levels <br>
 * Waiting for team members to test and to confirm completion of project <br>
+
+## Challenge completed<br>
+### 17/06/2020<br>
+* Code works with other members, project has been complete
+* Code had some minor errors like return function cannot be accessed due to being in if statements, bug has been fixed.
