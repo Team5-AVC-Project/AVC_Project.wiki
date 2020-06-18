@@ -51,3 +51,8 @@ Use "< br >" for line breaks <br>
 ### 17/06/2020<br>
 * Code works with other members, project has been complete
 * Code had some minor errors like return function cannot be accessed due to being in if statements, bug has been fixed.
+
+## Finished installations<br>
+### 18/06/2020<br>
+* Code installation instructions added to README.md
+* HTML errors don't show up properly when previewing changes, many commits done
